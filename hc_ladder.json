@@ -2107,7 +2107,7 @@
     "Class": "Sorceress",
     "Stats": {
       "Level": 98,
-      "Experience": 3398388552,
+      "Experience": 3398840165,
       "Strength": 70,
       "Dexterity": 25,
       "Vitality": 450,
@@ -2116,8 +2116,8 @@
       "Life": 2388,
       "BaseMana": 229,
       "Mana": 985,
-      "Gold": 0,
-      "Stashed": 2146614
+      "Gold": 12529,
+      "Stashed": 2500000
     },
     "Bonus": {
       "Strength": 48,
@@ -3875,29 +3875,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Normal",
-        "ID": "923571623",
-        "QualityCode": "q_normal",
-        "Title": "Tome of Identify",
-        "Tag": "Tome of Identify",
-        "TextTag": "Identify Book",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "99",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 0,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Unique",
         "ID": "752895541",
         "QualityCode": "q_unique",
@@ -4003,75 +3980,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Normal",
-        "ID": "4074288091",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "99",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "4007488825",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "99",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 8,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Flawless Skull",
-        "Tag": "Flawless Skull",
-        "TextTag": "Flawless Skull",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 15,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Unknown",
         "ID": "0",
         "QualityCode": "",
@@ -4133,6 +4041,98 @@
         "Position": {
           "x": 8,
           "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Normal",
+        "ID": "923571623",
+        "QualityCode": "q_normal",
+        "Title": "Tome of Identify",
+        "Tag": "Tome of Identify",
+        "TextTag": "Identify Book",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "99",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 0,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Normal",
+        "ID": "2469947713",
+        "QualityCode": "q_normal",
+        "Title": "Key",
+        "Tag": "Key",
+        "TextTag": "Skeleton Key",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "99",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 7,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Normal",
+        "ID": "771546881",
+        "QualityCode": "q_normal",
+        "Title": "Key",
+        "Tag": "Key",
+        "TextTag": "Skeleton Key",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "99",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 8,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Flawless Skull",
+        "Tag": "Flawless Skull",
+        "TextTag": "Flawless Skull",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 7,
+          "y": 2
         },
         "Size": {
           "invheight": 1,
@@ -220579,7 +220579,7 @@
     "Class": "Sorceress",
     "Stats": {
       "Level": 90,
-      "Experience": 1747239405,
+      "Experience": 1749949121,
       "Strength": 70,
       "Dexterity": 25,
       "Vitality": 410,
@@ -220588,7 +220588,7 @@
       "Life": 2140,
       "BaseMana": 213,
       "Mana": 654,
-      "Gold": 31150,
+      "Gold": 79896,
       "Stashed": 2500000
     },
     "Bonus": {
@@ -222183,29 +222183,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Flawless Skull",
-        "Tag": "Flawless Skull",
-        "TextTag": "Flawless Skull",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 15,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 9,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Magic",
         "ID": "801549204",
         "QualityCode": "q_magic",
@@ -222773,6 +222750,29 @@
         "Position": {
           "x": 7,
           "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Flawless Skull",
+        "Tag": "Flawless Skull",
+        "TextTag": "Flawless Skull",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 9,
+          "y": 2
         },
         "Size": {
           "invheight": 1,
@@ -459402,29 +459402,6 @@
         "Quality": "Unknown",
         "ID": "0",
         "QualityCode": "",
-        "Title": "Mephisto's Soulstone",
-        "Tag": "Mephisto's Soulstone",
-        "TextTag": "Mephisto SoulStone",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
         "Title": "Flawless Skull",
         "Tag": "Flawless Skull",
         "TextTag": "Flawless Skull",
@@ -459487,29 +459464,6 @@
         "Position": {
           "x": 4,
           "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "1072610207",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "5",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 1
         },
         "Size": {
           "invheight": 1,
@@ -459735,29 +459689,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Normal",
-        "ID": "2780940453",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "51",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 2,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Magic",
         "ID": "2945163002",
         "QualityCode": "q_magic",
@@ -459780,29 +459711,6 @@
         },
         "Size": {
           "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "2461322500",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "48",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 6,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
           "invwidth": 1
         },
         "Worn": ""
@@ -459911,121 +459819,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 6,
-          "y": 1
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 0,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 6,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 5,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Set",
         "ID": "698422996",
         "QualityCode": "q_set",
@@ -460045,12 +459838,35 @@
           "Half Freeze Duration"
         ],
         "Position": {
-          "x": 4,
+          "x": 6,
           "y": 0
         },
         "Size": {
           "invheight": 2,
           "invwidth": 2
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Mephisto's Soulstone",
+        "Tag": "Mephisto's Soulstone",
+        "TextTag": "Mephisto SoulStone",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 7,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
         },
         "Worn": ""
       }
@@ -829726,7 +829542,7 @@
     "Class": "Necromancer",
     "Stats": {
       "Level": 83,
-      "Experience": 890505915,
+      "Experience": 931609731,
       "Strength": 30,
       "Dexterity": 30,
       "Vitality": 370,
@@ -829735,7 +829551,7 @@
       "Life": 1454,
       "BaseMana": 189,
       "Mana": 589,
-      "Gold": 186895,
+      "Gold": 409175,
       "Stashed": 2500000
     },
     "Bonus": {
@@ -830128,6 +829944,38 @@
         "Worn": "ring2"
       },
       {
+        "Quality": "Set",
+        "ID": "3270185495",
+        "QualityCode": "q_set",
+        "Title": "Trang-Oul's Claws",
+        "Tag": "Heavy Bracers",
+        "TextTag": "Heavy Bracers",
+        "Ethereal": "False",
+        "Enhanced": "True",
+        "Defense": "37",
+        "Durability": "13",
+        "DurabilityMaximum": "16",
+        "ItemLevel": "89",
+        "LevelReq": 45,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+2 to Curses (Necromancer Only)",
+          "+20% Faster Cast Rate",
+          "+25% Increased Poison Damage",
+          "+30 Defense",
+          "Cold Resist +30%"
+        ],
+        "Position": {
+          "x": 10,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "gloves"
+      },
+      {
         "Quality": "Unique",
         "ID": "300415329",
         "QualityCode": "q_unique",
@@ -830187,38 +830035,6 @@
           "invwidth": 2
         },
         "Worn": "sweapon2"
-      },
-      {
-        "Quality": "Set",
-        "ID": "3270185495",
-        "QualityCode": "q_set",
-        "Title": "Trang-Oul's Claws",
-        "Tag": "Heavy Bracers",
-        "TextTag": "Heavy Bracers",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Defense": "37",
-        "Durability": "13",
-        "DurabilityMaximum": "16",
-        "ItemLevel": "89",
-        "LevelReq": 45,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+2 to Curses (Necromancer Only)",
-          "+20% Faster Cast Rate",
-          "+25% Increased Poison Damage",
-          "+30 Defense",
-          "Cold Resist +30%"
-        ],
-        "Position": {
-          "x": 10,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "gloves"
       },
       {
         "Quality": "Normal",
@@ -849265,16 +849081,16 @@
     "Class": "Necromancer",
     "Stats": {
       "Level": 96,
-      "Experience": 2872770503,
+      "Experience": 2881601822,
       "Strength": 81,
       "Dexterity": 25,
       "Vitality": 435,
       "Energy": 25,
       "BaseLife": 1135,
-      "Life": 1565,
+      "Life": 1669,
       "BaseMana": 215,
-      "Mana": 511,
-      "Gold": 958110,
+      "Mana": 586,
+      "Gold": 958336,
       "Stashed": 2500000
     },
     "Bonus": {
@@ -849302,30 +849118,6 @@
       "CooldownReduction": 0,
       "WeaponSetMain": {
         "Strength": 0,
-        "Dexterity": 0,
-        "Vitality": 0,
-        "Energy": 0,
-        "FireResistance": 24,
-        "MaximumFireResistance": 0,
-        "ColdResistance": 24,
-        "MaximumColdResistance": 0,
-        "LightningResistance": 24,
-        "MaximumLightningResistance": 0,
-        "PoisonResistance": 24,
-        "MaximumPoisonResistance": 0,
-        "MagicFind": 0,
-        "GoldFind": 0,
-        "FasterCastRate": 0,
-        "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 0,
-        "CrushingBlow": 0,
-        "OpenWounds": 0,
-        "DeadlyStrike": 0,
-        "DamageReduction": 0,
-        "CooldownReduction": 0
-      },
-      "WeaponSetOffhand": {
-        "Strength": 0,
         "Dexterity": 10,
         "Vitality": 0,
         "Energy": 20,
@@ -849340,6 +849132,30 @@
         "MagicFind": 0,
         "GoldFind": 0,
         "FasterCastRate": 40,
+        "FasterHitRecovery": 0,
+        "IncreasedAttackSpeed": 0,
+        "CrushingBlow": 0,
+        "OpenWounds": 0,
+        "DeadlyStrike": 0,
+        "DamageReduction": 0,
+        "CooldownReduction": 0
+      },
+      "WeaponSetOffhand": {
+        "Strength": 0,
+        "Dexterity": 0,
+        "Vitality": 0,
+        "Energy": 0,
+        "FireResistance": 24,
+        "MaximumFireResistance": 0,
+        "ColdResistance": 24,
+        "MaximumColdResistance": 0,
+        "LightningResistance": 24,
+        "MaximumLightningResistance": 0,
+        "PoisonResistance": 24,
+        "MaximumPoisonResistance": 0,
+        "MagicFind": 0,
+        "GoldFind": 0,
+        "FasterCastRate": 0,
         "FasterHitRecovery": 0,
         "IncreasedAttackSpeed": 0,
         "CrushingBlow": 0,
@@ -849506,7 +849322,7 @@
         "Ethereal": "False",
         "Enhanced": "True",
         "Defense": "455",
-        "Durability": "23",
+        "Durability": "24",
         "DurabilityMaximum": "24",
         "ItemLevel": "87",
         "LevelReq": 57,
@@ -849760,6 +849576,74 @@
         "Worn": "helmet"
       },
       {
+        "Quality": "Unique",
+        "ID": "1243652886",
+        "QualityCode": "q_unique",
+        "Title": "Death's Web",
+        "Tag": "Unearthed Wand",
+        "TextTag": "Unearthed Wand",
+        "Ethereal": "True",
+        "Enhanced": "False",
+        "DamageMinimum": "33",
+        "DamageMaximum": "42",
+        "Durability": "51",
+        "DurabilityMaximum": "51",
+        "ItemLevel": "88",
+        "LevelReq": 66,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+2 to All Skills",
+          "+2 to Poison and Bone Skills (Necromancer Only)",
+          "+50% Damage to Undead",
+          "-44% to Enemy Poison Resistance",
+          "+11 to Mana after each Kill",
+          "+10 Life after each Kill",
+          "Ethereal (Cannot be Repaired)"
+        ],
+        "Position": {
+          "x": 11,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 1
+        },
+        "Worn": "sweapon1"
+      },
+      {
+        "Quality": "Unique",
+        "ID": "1578247824",
+        "QualityCode": "q_unique",
+        "Title": "Boneflame",
+        "Tag": "Succubus Skull",
+        "TextTag": "Succubae Skull",
+        "Ethereal": "False",
+        "Enhanced": "True",
+        "Block": "30",
+        "Defense": "147",
+        "Durability": "20",
+        "DurabilityMaximum": "20",
+        "ItemLevel": "91",
+        "LevelReq": 72,
+        "SocketCount": "0",
+        "PropertyList": [
+          "15% Chance to cast level 3 Terror when struck",
+          "+3 to Necromancer Skill Levels",
+          "+20% Faster Run/Walk",
+          "+132% Enhanced Defense",
+          "All Resistances +24"
+        ],
+        "Position": {
+          "x": 12,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
+        },
+        "Worn": "sweapon2"
+      },
+      {
         "Quality": "Superior",
         "ID": "2878192615",
         "QualityCode": "q_runeword",
@@ -849896,14 +849780,14 @@
           "Socketed (4)"
         ],
         "Position": {
-          "x": 11,
+          "x": 4,
           "y": 0
         },
         "Size": {
           "invheight": 3,
           "invwidth": 2
         },
-        "Worn": "sweapon1"
+        "Worn": "weapon1"
       },
       {
         "Quality": "Unique",
@@ -849960,74 +849844,6 @@
           "All Resistances +40",
           "+7 to Mana after each Kill",
           "Socketed (1)"
-        ],
-        "Position": {
-          "x": 12,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "sweapon2"
-      },
-      {
-        "Quality": "Unique",
-        "ID": "1243652886",
-        "QualityCode": "q_unique",
-        "Title": "Death's Web",
-        "Tag": "Unearthed Wand",
-        "TextTag": "Unearthed Wand",
-        "Ethereal": "True",
-        "Enhanced": "False",
-        "DamageMinimum": "33",
-        "DamageMaximum": "42",
-        "Durability": "51",
-        "DurabilityMaximum": "51",
-        "ItemLevel": "88",
-        "LevelReq": 66,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+2 to All Skills",
-          "+2 to Poison and Bone Skills (Necromancer Only)",
-          "+50% Damage to Undead",
-          "-44% to Enemy Poison Resistance",
-          "+11 to Mana after each Kill",
-          "+10 Life after each Kill",
-          "Ethereal (Cannot be Repaired)"
-        ],
-        "Position": {
-          "x": 4,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": "weapon1"
-      },
-      {
-        "Quality": "Unique",
-        "ID": "1578247824",
-        "QualityCode": "q_unique",
-        "Title": "Boneflame",
-        "Tag": "Succubus Skull",
-        "TextTag": "Succubae Skull",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Block": "30",
-        "Defense": "147",
-        "Durability": "19",
-        "DurabilityMaximum": "20",
-        "ItemLevel": "91",
-        "LevelReq": 72,
-        "SocketCount": "0",
-        "PropertyList": [
-          "15% Chance to cast level 3 Terror when struck",
-          "+3 to Necromancer Skill Levels",
-          "+20% Faster Run/Walk",
-          "+132% Enhanced Defense",
-          "All Resistances +24"
         ],
         "Position": {
           "x": 5,
@@ -851363,34 +851179,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Rare",
-        "ID": "647500064",
-        "QualityCode": "q_rare",
-        "Title": "Rune Eye",
-        "Tag": "Burnt Forest Relic",
-        "TextTag": "Burnt Forest Relic",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "88",
-        "LevelReq": 80,
-        "SocketCount": "0",
-        "PropertyList": [
-          "30% Chance to cast level 13 Decrepify on striking",
-          "+97% Enhanced Defense",
-          "85% Reduced Curse Duration",
-          "20% chance to Avoid"
-        ],
-        "Position": {
-          "x": 4,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Unique",
         "ID": "195774648",
         "QualityCode": "q_unique",
@@ -851478,25 +851266,130 @@
       },
       {
         "Quality": "Rare",
-        "ID": "2082972998",
+        "ID": "2237986453",
         "QualityCode": "q_rare",
-        "Title": "Bitter Eye",
+        "Title": "Stone Eye",
         "Tag": "Desecrated Temple Relic",
         "TextTag": "Desecrated Temple Relic",
         "Ethereal": "False",
         "Enhanced": "False",
-        "ItemLevel": "99",
+        "ItemLevel": "87",
+        "LevelReq": 80,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Level 10 Redemption Aura When Equipped",
+          "Level 10 Slow Nearby Enemies by 20%% Aura When Equipped",
+          "48% Bonus to Attack Rating",
+          "Adds 30-40 Magic damage",
+          "Adds 63-150 Lightning damage"
+        ],
+        "Position": {
+          "x": 3,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Rare",
+        "ID": "624787326",
+        "QualityCode": "q_rare",
+        "Title": "Dread Eye",
+        "Tag": "Burnt Forest Relic",
+        "TextTag": "Burnt Forest Relic",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "92",
         "LevelReq": 80,
         "SocketCount": "0",
         "PropertyList": [
           "Level 10 Slow Nearby Enemies by 20%% Aura When Equipped",
-          "Adds 149-150 cold damage",
-          "+35% Increased Poison Damage",
-          "+46% Increased Cold Damage",
-          "Attacker Takes Damage of 22"
+          "+107% Increased Attack Speed",
+          "Adds 63-200 Lightning damage",
+          "17% chance to Avoid"
+        ],
+        "Position": {
+          "x": 2,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Rare",
+        "ID": "647500064",
+        "QualityCode": "q_rare",
+        "Title": "Rune Eye",
+        "Tag": "Burnt Forest Relic",
+        "TextTag": "Burnt Forest Relic",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "88",
+        "LevelReq": 80,
+        "SocketCount": "0",
+        "PropertyList": [
+          "30% Chance to cast level 13 Decrepify on striking",
+          "+97% Enhanced Defense",
+          "85% Reduced Curse Duration",
+          "20% chance to Avoid"
         ],
         "Position": {
           "x": 5,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Rare",
+        "ID": "2402038279",
+        "QualityCode": "q_rare",
+        "Title": "Viper Eye",
+        "Tag": "Frigid Plateau Relic",
+        "TextTag": "Frigid Plateau Relic",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "88",
+        "LevelReq": 80,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Replenish Life 49 per second",
+          "Magic Absorb 45%"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Super Mana Potion",
+        "Tag": "Super Mana Potion",
+        "TextTag": "Greater Mana Potion",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 4,
           "y": 2
         },
         "Size": {
@@ -972592,17 +972485,17 @@
     "IsDead": false,
     "Class": "Paladin",
     "Stats": {
-      "Level": 81,
-      "Experience": 763946650,
+      "Level": 82,
+      "Experience": 831959533,
       "Strength": 70,
       "Dexterity": 20,
       "Vitality": 370,
       "Energy": 15,
-      "BaseLife": 1350,
-      "Life": 2219,
-      "BaseMana": 135,
-      "Mana": 531,
-      "Gold": 257360,
+      "BaseLife": 1352,
+      "Life": 2242,
+      "BaseMana": 136,
+      "Mana": 535,
+      "Gold": 777120,
       "Stashed": 2500000
     },
     "Bonus": {
@@ -972680,7 +972573,7 @@
     "SkillTabs": [
       {
         "Name": "Combat Skills",
-        "Total": 63,
+        "Total": 64,
         "Skills": [
           {
             "ID": 1,
@@ -972725,7 +972618,7 @@
           {
             "ID": 22,
             "Name": "Holy Shield",
-            "Level": 16
+            "Level": 17
           },
           {
             "ID": 26,
@@ -972797,10 +972690,10 @@
         ]
       }
     ],
-    "MercenaryExperience": 59186316,
+    "MercenaryExperience": 61394782,
     "MercenaryType": "Desert Mercenary",
     "MercenaryName": "Jemali",
-    "MercenaryLevel": "78",
+    "MercenaryLevel": "79",
     "Equipped": [
       {
         "Quality": "Unique",
@@ -972849,8 +972742,8 @@
           "+2 to All Skills",
           "+2 to all Attributes",
           "+38 to Life",
-          "+121 to Life (Based on Character Level)",
-          "+121 to Mana (Based on Character Level)",
+          "+123 to Life (Based on Character Level)",
+          "+123 to Mana (Based on Character Level)",
           "Physical Damage Taken Reduced by 10%",
           "50% Better Chance of Getting Magic Items",
           "Socketed (1)"
@@ -972960,7 +972853,7 @@
         "Ethereal": "False",
         "Enhanced": "True",
         "Defense": "262",
-        "Durability": "45",
+        "Durability": "44",
         "DurabilityMaximum": "60",
         "ItemLevel": "85",
         "LevelReq": 41,
@@ -973614,29 +973507,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Normal",
-        "ID": "3027051534",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "48",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 8,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Unknown",
         "ID": "0",
         "QualityCode": "",
@@ -973729,29 +973599,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Flawless Skull",
-        "Tag": "Flawless Skull",
-        "TextTag": "Flawless Skull",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 15,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Unique",
         "ID": "3458136502",
         "QualityCode": "q_unique",
@@ -973776,32 +973623,6 @@
         },
         "Size": {
           "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "555820911",
-        "QualityCode": "q_magic",
-        "Title": "Lion Branded Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "88",
-        "LevelReq": 42,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Combat Skills (Paladin Only)"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
           "invwidth": 1
         },
         "Worn": ""
@@ -974352,6 +974173,153 @@
         "Size": {
           "invheight": 1,
           "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Normal",
+        "ID": "3491636442",
+        "QualityCode": "q_normal",
+        "Title": "Key",
+        "Tag": "Key",
+        "TextTag": "Skeleton Key",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "86",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 8,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Flawless Skull",
+        "Tag": "Flawless Skull",
+        "TextTag": "Flawless Skull",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 7,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2514176130",
+        "QualityCode": "q_magic",
+        "Title": "Lion Branded Grand Charm of Life",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "86",
+        "LevelReq": 42,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+1 to Combat Skills (Paladin Only)",
+          "+18 to Life"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 6
+        },
+        "Size": {
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "114081509",
+        "QualityCode": "q_magic",
+        "Title": "Amulet",
+        "Tag": "Amulet",
+        "TextTag": "amulet",
+        "Ethereal": "False",
+        "AlternateGraphics": "0",
+        "ItemLevel": "85",
+        "LevelReq": 8,
+        "PropertyList": [
+          "\u00ffc1Unidentified"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "2046209737",
+        "QualityCode": "q_magic",
+        "Title": "Small Charm",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "85",
+        "LevelReq": 10,
+        "PropertyList": [
+          "\u00ffc1Unidentified"
+        ],
+        "Position": {
+          "x": 6,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Rare",
+        "ID": "1372393057",
+        "QualityCode": "q_rare",
+        "Title": "Battle Boots",
+        "Tag": "Battle Boots",
+        "TextTag": "Battle Boots",
+        "Ethereal": "False",
+        "Defense": "48",
+        "Durability": "11",
+        "DurabilityMaximum": "18",
+        "ItemLevel": "85",
+        "LevelReq": 25,
+        "PropertyList": [
+          "\u00ffc1Unidentified"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 2,
+          "invwidth": 2
         },
         "Worn": ""
       }
@@ -1030855,1151 +1030823,6 @@
           "+2 to Mana after each Kill",
           "23% Better Chance of Getting Magic Items",
           "Socketed (4)"
-        ],
-        "Position": {
-          "x": 4,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 4,
-          "invwidth": 2
-        },
-        "Worn": "weapon1"
-      }
-    ]
-  },
-  {
-    "Title": "Destroyer",
-    "Name": "piupiupal",
-    "IsLadder": true,
-    "IsHardcore": true,
-    "IsDead": true,
-    "Class": "Paladin",
-    "Stats": {
-      "Level": 56,
-      "Experience": 88714160,
-      "Strength": 80,
-      "Dexterity": 20,
-      "Vitality": 250,
-      "Energy": 20,
-      "BaseLife": 907,
-      "Life": 0,
-      "BaseMana": 105,
-      "Mana": 64,
-      "Gold": 0,
-      "Stashed": 1385408
-    },
-    "Bonus": {
-      "Strength": 0,
-      "Dexterity": 5,
-      "Vitality": 0,
-      "Energy": 0,
-      "FireResistance": 43,
-      "MaximumFireResistance": 0,
-      "ColdResistance": 40,
-      "MaximumColdResistance": 0,
-      "LightningResistance": 49,
-      "MaximumLightningResistance": 0,
-      "PoisonResistance": 40,
-      "MaximumPoisonResistance": 0,
-      "MagicFind": 0,
-      "GoldFind": 0,
-      "FasterCastRate": 0,
-      "FasterHitRecovery": 12,
-      "IncreasedAttackSpeed": 0,
-      "CrushingBlow": 0,
-      "OpenWounds": 0,
-      "DeadlyStrike": 0,
-      "DamageReduction": 0,
-      "CooldownReduction": 0,
-      "WeaponSetMain": {
-        "Strength": 0,
-        "Dexterity": 0,
-        "Vitality": 0,
-        "Energy": 0,
-        "FireResistance": 0,
-        "MaximumFireResistance": 0,
-        "ColdResistance": 0,
-        "MaximumColdResistance": 0,
-        "LightningResistance": 0,
-        "MaximumLightningResistance": 0,
-        "PoisonResistance": 0,
-        "MaximumPoisonResistance": 0,
-        "MagicFind": 0,
-        "GoldFind": 0,
-        "FasterCastRate": 0,
-        "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 0,
-        "CrushingBlow": 0,
-        "OpenWounds": 0,
-        "DeadlyStrike": 0,
-        "DamageReduction": 0,
-        "CooldownReduction": 0
-      },
-      "WeaponSetOffhand": {
-        "Strength": 0,
-        "Dexterity": 0,
-        "Vitality": 0,
-        "Energy": 0,
-        "FireResistance": 0,
-        "MaximumFireResistance": 0,
-        "ColdResistance": 0,
-        "MaximumColdResistance": 0,
-        "LightningResistance": 0,
-        "MaximumLightningResistance": 0,
-        "PoisonResistance": 0,
-        "MaximumPoisonResistance": 0,
-        "MagicFind": 0,
-        "GoldFind": 0,
-        "FasterCastRate": 0,
-        "FasterHitRecovery": 0,
-        "IncreasedAttackSpeed": 0,
-        "CrushingBlow": 0,
-        "OpenWounds": 0,
-        "DeadlyStrike": 0,
-        "DamageReduction": 0,
-        "CooldownReduction": 0
-      }
-    },
-    "SkillTabs": [
-      {
-        "Name": "Combat Skills",
-        "Total": 45,
-        "Skills": [
-          {
-            "ID": 1,
-            "Name": "Sacrifice",
-            "Level": 1
-          },
-          {
-            "ID": 6,
-            "Name": "Holy Bolt",
-            "Level": 20
-          },
-          {
-            "ID": 11,
-            "Name": "Zeal",
-            "Level": 1
-          },
-          {
-            "ID": 16,
-            "Name": "Vengeance",
-            "Level": 1
-          },
-          {
-            "ID": 17,
-            "Name": "Blessed Hammer",
-            "Level": 1
-          },
-          {
-            "ID": 21,
-            "Name": "Absolution",
-            "Level": 1
-          },
-          {
-            "ID": 26,
-            "Name": "Fist of the Heavens",
-            "Level": 20
-          }
-        ]
-      },
-      {
-        "Name": "Offensive Auras",
-        "Total": 18,
-        "Skills": [
-          {
-            "ID": 3,
-            "Name": "Might",
-            "Level": 1
-          },
-          {
-            "ID": 7,
-            "Name": "Holy Fire",
-            "Level": 1
-          },
-          {
-            "ID": 8,
-            "Name": "Precision",
-            "Level": 1
-          },
-          {
-            "ID": 19,
-            "Name": "Holy Freeze",
-            "Level": 1
-          },
-          {
-            "ID": 23,
-            "Name": "Holy Shock",
-            "Level": 12
-          },
-          {
-            "ID": 24,
-            "Name": "Sanctuary",
-            "Level": 1
-          },
-          {
-            "ID": 28,
-            "Name": "Conviction",
-            "Level": 1
-          }
-        ]
-      },
-      {
-        "Name": "Defensive Auras",
-        "Total": 0,
-        "Skills": []
-      }
-    ],
-    "MercenaryExperience": 19673442,
-    "MercenaryType": "Desert Mercenary",
-    "MercenaryName": "Hazade",
-    "MercenaryLevel": "54",
-    "Equipped": [],
-    "Inventory": [
-      {
-        "Quality": "Normal",
-        "ID": "267723016",
-        "QualityCode": "q_normal",
-        "Title": "Tome of Identify",
-        "Tag": "Tome of Identify",
-        "TextTag": "Identify Book",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "8",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1046216794",
-        "QualityCode": "q_magic",
-        "Title": "Azure Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "5",
-        "LevelReq": 1,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Cold Resist +14%"
-        ],
-        "Position": {
-          "x": 8,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1777616476",
-        "QualityCode": "q_magic",
-        "Title": "Russet Small Charm",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "19",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Fire Resist +6%"
-        ],
-        "Position": {
-          "x": 8,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3868696280",
-        "QualityCode": "q_magic",
-        "Title": "Viridian Small Charm",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "14",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Poison Resist +7%"
-        ],
-        "Position": {
-          "x": 5,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2727410702",
-        "QualityCode": "q_magic",
-        "Title": "Grand Charm of Life",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "20",
-        "LevelReq": 14,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+18 to Life"
-        ],
-        "Position": {
-          "x": 4,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "14524742",
-        "QualityCode": "q_magic",
-        "Title": "Small Charm of Life",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "25",
-        "LevelReq": 14,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+5 to Life"
-        ],
-        "Position": {
-          "x": 2,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "635619475",
-        "QualityCode": "q_magic",
-        "Title": "Lizard's Large Charm of Life",
-        "Tag": "Large Charm",
-        "TextTag": "Charm Medium",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "25",
-        "LevelReq": 12,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+15 to Life",
-          "+12 to Mana"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3237244805",
-        "QualityCode": "q_magic",
-        "Title": "Small Charm of Life",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "22",
-        "LevelReq": 14,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+10 to Life"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3772809878",
-        "QualityCode": "q_magic",
-        "Title": "Grand Charm of Life",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "24",
-        "LevelReq": 14,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+19 to Life"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3692498639",
-        "QualityCode": "q_magic",
-        "Title": "Coral Grand Charm of Balance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "43",
-        "LevelReq": 15,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+12% Faster Hit Recovery",
-          "Lightning Resist +23%"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2896861904",
-        "QualityCode": "q_magic",
-        "Title": "Lapis Small Charm",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "32",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Cold Resist +6%"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2730912743",
-        "QualityCode": "q_magic",
-        "Title": "Small Charm of Life",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "14",
-        "LevelReq": 14,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+9 to Life"
-        ],
-        "Position": {
-          "x": 4,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1514386026",
-        "QualityCode": "q_magic",
-        "Title": "Russet Grand Charm",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "47",
-        "LevelReq": 7,
-        "SocketCount": "0",
-        "PropertyList": [
-          "Fire Resist +17%"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2745714349",
-        "QualityCode": "q_magic",
-        "Title": "Grand Charm of Sustenance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "48",
-        "LevelReq": 23,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+25 to Life"
-        ],
-        "Position": {
-          "x": 5,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3256107374",
-        "QualityCode": "q_magic",
-        "Title": "Ocher Small Charm of Dexterity",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "23",
-        "LevelReq": 10,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Dexterity",
-          "Lightning Resist +6%"
-        ],
-        "Position": {
-          "x": 3,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "1377638537",
-        "QualityCode": "q_magic",
-        "Title": "Small Charm of Sustenance",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "48",
-        "LevelReq": 17,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+14 to Life"
-        ],
-        "Position": {
-          "x": 7,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "3696535882",
-        "QualityCode": "q_normal",
-        "Title": "Horadric Cube",
-        "Tag": "Horadric Cube",
-        "TextTag": "Horadric Cube",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "13",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 2,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "2987634541",
-        "QualityCode": "q_magic",
-        "Title": "Beryl Grand Charm of Dexterity",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "50",
-        "LevelReq": 1,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+4 to Dexterity",
-          "Poison Resist +13%"
-        ],
-        "Position": {
-          "x": 3,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "1375749899",
-        "QualityCode": "q_normal",
-        "Title": "Key",
-        "Tag": "Key",
-        "TextTag": "Skeleton Key",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "56",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 4,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3896462287",
-        "QualityCode": "q_magic",
-        "Title": "Grand Charm of Sustenance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "61",
-        "LevelReq": 23,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+24 to Life"
-        ],
-        "Position": {
-          "x": 2,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "3352908660",
-        "QualityCode": "q_normal",
-        "Title": "Tome of Town Portal",
-        "Tag": "Tome of Town Portal",
-        "TextTag": "Town Portal Book",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "8",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 0,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3359083983",
-        "QualityCode": "q_magic",
-        "Title": "Jagged Grand Charm of Sustenance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "1",
-        "ItemLevel": "61",
-        "LevelReq": 23,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+1 to Maximum Damage",
-          "+24 to Life"
-        ],
-        "Position": {
-          "x": 6,
-          "y": 6
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "75923190",
-        "QualityCode": "q_magic",
-        "Title": "Large Charm of Life",
-        "Tag": "Large Charm",
-        "TextTag": "Charm Medium",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "61",
-        "LevelReq": 9,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+12 to Life"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 7
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Full Rejuvenation Potion",
-        "Tag": "Full Rejuvenation Potion",
-        "TextTag": "Full Rejuv Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 6,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3612110306",
-        "QualityCode": "q_magic",
-        "Title": "Amulet",
-        "Tag": "Amulet",
-        "TextTag": "amulet",
-        "Ethereal": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "65",
-        "LevelReq": 7,
-        "PropertyList": [
-          "\u00ffc1Unidentified"
-        ],
-        "Position": {
-          "x": 9,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Normal",
-        "ID": "2647031124",
-        "QualityCode": "q_normal",
-        "Title": "Studded Leather",
-        "Tag": "Studded Leather",
-        "TextTag": "Studded Leather",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "32",
-        "Durability": "30",
-        "DurabilityMaximum": "32",
-        "ItemLevel": "65",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 0,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 2
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Healing Potion",
-        "Tag": "Super Healing Potion",
-        "TextTag": "Greater Healing Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 9,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Greater Healing Potion",
-        "Tag": "Greater Healing Potion",
-        "TextTag": "Strong Healing Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 9,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Greater Mana Potion",
-        "Tag": "Greater Mana Potion",
-        "TextTag": "Strong Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 9,
-          "y": 1
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Healing Potion",
-        "Tag": "Super Healing Potion",
-        "TextTag": "Greater Healing Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 9,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Greater Healing Potion",
-        "Tag": "Greater Healing Potion",
-        "TextTag": "Strong Healing Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 8,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      }
-    ],
-    "MercenaryEquipped": [
-      {
-        "Quality": "Rare",
-        "ID": "41968393",
-        "QualityCode": "q_rare",
-        "Title": "Dread Brow",
-        "Tag": "Helm",
-        "TextTag": "Helm",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "Defense": "18",
-        "Durability": "19",
-        "DurabilityMaximum": "24",
-        "ItemLevel": "36",
-        "LevelReq": 9,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+10% Faster Hit Recovery",
-          "+3 to Energy",
-          "Cold Resist +13%",
-          "Fire Resist +19%",
-          "Poison Resist +7%"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 2,
-          "invwidth": 2
-        },
-        "Worn": "helmet"
-      },
-      {
-        "Quality": "Rare",
-        "ID": "2371475004",
-        "QualityCode": "q_rare",
-        "Title": "Storm Shell",
-        "Tag": "Full Plate Mail",
-        "TextTag": "Full Plate Mail",
-        "Ethereal": "False",
-        "Enhanced": "True",
-        "Defense": "162",
-        "Durability": "54",
-        "DurabilityMaximum": "70",
-        "ItemLevel": "50",
-        "LevelReq": 23,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+75% Enhanced Defense",
-          "+5 to Strength",
-          "Poison Resist +16%"
-        ],
-        "Position": {
-          "x": 3,
-          "y": 0
-        },
-        "Size": {
-          "invheight": 3,
-          "invwidth": 2
-        },
-        "Worn": "body"
-      },
-      {
-        "Quality": "Normal",
-        "ID": "1499377222",
-        "QualityCode": "q_normal",
-        "Title": "Voulge",
-        "Tag": "Voulge",
-        "TextTag": "Voulge",
-        "RuneTag": "Nef",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "DamageMinimum": "6",
-        "DamageMaximum": "21",
-        "Durability": "181",
-        "DurabilityMaximum": "215",
-        "ItemLevel": "18",
-        "LevelReq": 13,
-        "Sockets": [
-          {
-            "Quality": "Magic",
-            "ID": "1926651506",
-            "QualityCode": "q_magic",
-            "Title": "Brute's Jewel",
-            "Tag": "Jewel",
-            "TextTag": "Jewel",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "AlternateGraphics": "2",
-            "ItemLevel": "19",
-            "LevelReq": 1,
-            "SocketCount": "0",
-            "PropertyList": [
-              "Melee attacks deal splash damage"
-            ],
-            "Position": {
-              "x": 0,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          },
-          {
-            "Quality": "Magic",
-            "ID": "2277236828",
-            "QualityCode": "q_magic",
-            "Title": "Ruby Jewel",
-            "Tag": "Jewel",
-            "TextTag": "Jewel",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "AlternateGraphics": "2",
-            "ItemLevel": "21",
-            "LevelReq": 13,
-            "SocketCount": "0",
-            "PropertyList": [
-              "Fire Resist +20%"
-            ],
-            "Position": {
-              "x": 1,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          },
-          {
-            "Quality": "Unknown",
-            "ID": "0",
-            "QualityCode": "",
-            "Title": "Nef Rune",
-            "Tag": "Nef Rune",
-            "TextTag": "Nef Rune",
-            "Ethereal": "False",
-            "Enhanced": "False",
-            "ItemLevel": "0",
-            "LevelReq": 13,
-            "SocketCount": "0",
-            "PropertyList": [
-              "Knockback"
-            ],
-            "Position": {
-              "x": 2,
-              "y": 0
-            },
-            "Size": {
-              "invheight": 1,
-              "invwidth": 1
-            },
-            "Worn": ""
-          }
-        ],
-        "SocketCount": "3",
-        "PropertyList": [
-          "Melee attacks deal splash damage",
-          "Knockback",
-          "Fire Resist +20%",
-          "Socketed (3)"
         ],
         "Position": {
           "x": 4,
