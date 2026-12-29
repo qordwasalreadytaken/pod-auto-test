@@ -220737,25 +220737,25 @@
     "IsDead": false,
     "Class": "Sorceress",
     "Stats": {
-      "Level": 53,
-      "Experience": 64631439,
+      "Level": 61,
+      "Experience": 139601947,
       "Strength": 50,
       "Dexterity": 25,
-      "Vitality": 220,
+      "Vitality": 270,
       "Energy": 35,
-      "BaseLife": 578,
-      "Life": 866,
-      "BaseMana": 139,
-      "Mana": 244,
-      "Gold": 22830,
-      "Stashed": 817525
+      "BaseLife": 690,
+      "Life": 982,
+      "BaseMana": 155,
+      "Mana": 268,
+      "Gold": 0,
+      "Stashed": 1093116
     },
     "Bonus": {
-      "Strength": 8,
+      "Strength": 5,
       "Dexterity": 23,
       "Vitality": 20,
       "Energy": 20,
-      "FireResistance": 71,
+      "FireResistance": 77,
       "MaximumFireResistance": 5,
       "ColdResistance": 96,
       "MaximumColdResistance": 0,
@@ -220825,7 +220825,7 @@
     "SkillTabs": [
       {
         "Name": "Fire Skills",
-        "Total": 20,
+        "Total": 27,
         "Skills": [
           {
             "ID": 1,
@@ -220850,7 +220850,7 @@
           {
             "ID": 26,
             "Name": "Fire Mastery",
-            "Level": 13
+            "Level": 20
           },
           {
             "ID": 27,
@@ -220877,7 +220877,7 @@
       },
       {
         "Name": "Cold Skills",
-        "Total": 37,
+        "Total": 40,
         "Skills": [
           {
             "ID": 4,
@@ -220922,15 +220922,15 @@
           {
             "ID": 30,
             "Name": "Cold Mastery",
-            "Level": 17
+            "Level": 20
           }
         ]
       }
     ],
-    "MercenaryExperience": 16603384,
+    "MercenaryExperience": 25386718,
     "MercenaryType": "Desert Mercenary",
     "MercenaryName": "Azrael",
-    "MercenaryLevel": "51",
+    "MercenaryLevel": "59",
     "Equipped": [
       {
         "Quality": "Set",
@@ -221122,7 +221122,7 @@
         "Ethereal": "False",
         "Enhanced": "True",
         "Defense": "127",
-        "Durability": "14",
+        "Durability": "24",
         "DurabilityMaximum": "24",
         "ItemLevel": "85",
         "LevelReq": 29,
@@ -221154,7 +221154,7 @@
         "Ethereal": "False",
         "Enhanced": "True",
         "Defense": "54",
-        "Durability": "10",
+        "Durability": "12",
         "DurabilityMaximum": "12",
         "ItemLevel": "91",
         "LevelReq": 28,
@@ -221189,7 +221189,7 @@
         "Enhanced": "False",
         "DamageMinimum": "5",
         "DamageMaximum": "15",
-        "Durability": "48",
+        "Durability": "100",
         "DurabilityMaximum": "100",
         "ItemLevel": "87",
         "LevelReq": 25,
@@ -221298,14 +221298,14 @@
         "SocketCount": "4",
         "PropertyList": [
           "+2 to All Skills",
-          "19% Faster Cast Rate (Based on Character Level)",
+          "22% Faster Cast Rate (Based on Character Level)",
           "+55% Faster Hit Recovery",
           "+1 Lightning damage",
           "+3 cold damage",
           "+75 poison damage over 5 seconds",
           "7% Life stolen per hit",
           "+75 Defense vs. Missile",
-          "+53 to Mana (Based on Character Level)",
+          "+61 to Mana (Based on Character Level)",
           "+4 Magic Absorb",
           "Socketed (4)"
         ],
@@ -221330,7 +221330,7 @@
         "Enhanced": "True",
         "Block": "57",
         "Defense": "56",
-        "Durability": "64",
+        "Durability": "63",
         "DurabilityMaximum": "64",
         "ItemLevel": "89",
         "LevelReq": 31,
@@ -221683,29 +221683,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Flawless Skull",
-        "Tag": "Flawless Skull",
-        "TextTag": "Flawless Skull",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 15,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 0,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Normal",
         "ID": "3203235678",
         "QualityCode": "q_normal",
@@ -221826,32 +221803,6 @@
         },
         "Size": {
           "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
-        "ID": "3327723284",
-        "QualityCode": "q_magic",
-        "Title": "Grand Charm of Sustenance",
-        "Tag": "Grand Charm",
-        "TextTag": "Charm Large",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "0",
-        "ItemLevel": "48",
-        "LevelReq": 23,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+21 to Life"
-        ],
-        "Position": {
-          "x": 1,
-          "y": 5
-        },
-        "Size": {
-          "invheight": 3,
           "invwidth": 1
         },
         "Worn": ""
@@ -222083,32 +222034,6 @@
       },
       {
         "Quality": "Magic",
-        "ID": "707421382",
-        "QualityCode": "q_magic",
-        "Title": "Small Charm of Dexterity",
-        "Tag": "Small Charm",
-        "TextTag": "Charm Small",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "57",
-        "LevelReq": 16,
-        "SocketCount": "0",
-        "PropertyList": [
-          "+2 to Dexterity"
-        ],
-        "Position": {
-          "x": 0,
-          "y": 8
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Magic",
         "ID": "3736643778",
         "QualityCode": "q_magic",
         "Title": "Small Charm of Dexterity",
@@ -222175,29 +222100,6 @@
         "Position": {
           "x": 6,
           "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 5,
-          "y": 4
         },
         "Size": {
           "invheight": 1,
@@ -222459,98 +222361,6 @@
         "Worn": ""
       },
       {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 3,
-          "y": 1
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 3,
-          "y": 2
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 2,
-          "y": 4
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Ruby",
-        "Tag": "Ruby",
-        "TextTag": "Ruby",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 12,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 7,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
         "Quality": "Magic",
         "ID": "1679081114",
         "QualityCode": "q_magic",
@@ -222600,29 +222410,6 @@
         },
         "Size": {
           "invheight": 2,
-          "invwidth": 1
-        },
-        "Worn": ""
-      },
-      {
-        "Quality": "Unknown",
-        "ID": "0",
-        "QualityCode": "",
-        "Title": "Super Mana Potion",
-        "Tag": "Super Mana Potion",
-        "TextTag": "Greater Mana Potion",
-        "Ethereal": "False",
-        "Enhanced": "False",
-        "ItemLevel": "0",
-        "LevelReq": 0,
-        "SocketCount": "0",
-        "PropertyList": [],
-        "Position": {
-          "x": 3,
-          "y": 3
-        },
-        "Size": {
-          "invheight": 1,
           "invwidth": 1
         },
         "Worn": ""
@@ -222681,26 +222468,276 @@
       },
       {
         "Quality": "Magic",
-        "ID": "1291082089",
+        "ID": "1949025078",
         "QualityCode": "q_magic",
-        "Title": "Large Charm of Strength",
-        "Tag": "Large Charm",
-        "TextTag": "Charm Medium",
+        "Title": "Grand Charm of Sustenance",
+        "Tag": "Grand Charm",
+        "TextTag": "Charm Large",
         "Ethereal": "False",
         "Enhanced": "False",
-        "AlternateGraphics": "2",
-        "ItemLevel": "12",
-        "LevelReq": 2,
+        "AlternateGraphics": "1",
+        "ItemLevel": "68",
+        "LevelReq": 23,
         "SocketCount": "0",
         "PropertyList": [
-          "+3 to Strength"
+          "+25 to Life"
         ],
         "Position": {
-          "x": 4,
+          "x": 1,
           "y": 5
         },
         "Size": {
-          "invheight": 2,
+          "invheight": 3,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Flawless Skull",
+        "Tag": "Flawless Skull",
+        "TextTag": "Flawless Skull",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 7,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Flawless Skull",
+        "Tag": "Flawless Skull",
+        "TextTag": "Flawless Skull",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 15,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 7,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "707421382",
+        "QualityCode": "q_magic",
+        "Title": "Small Charm of Dexterity",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "2",
+        "ItemLevel": "57",
+        "LevelReq": 16,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+2 to Dexterity"
+        ],
+        "Position": {
+          "x": 0,
+          "y": 8
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Magic",
+        "ID": "3610165869",
+        "QualityCode": "q_magic",
+        "Title": "Russet Small Charm of Flame",
+        "Tag": "Small Charm",
+        "TextTag": "Charm Small",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "AlternateGraphics": "1",
+        "ItemLevel": "68",
+        "LevelReq": 10,
+        "SocketCount": "0",
+        "PropertyList": [
+          "Adds 1-2 Fire damage",
+          "Fire Resist +6%"
+        ],
+        "Position": {
+          "x": 4,
+          "y": 6
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Super Mana Potion",
+        "Tag": "Super Mana Potion",
+        "TextTag": "Greater Mana Potion",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 6,
+          "y": 2
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Super Mana Potion",
+        "Tag": "Super Mana Potion",
+        "TextTag": "Greater Mana Potion",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 4,
+          "y": 3
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Super Mana Potion",
+        "Tag": "Super Mana Potion",
+        "TextTag": "Greater Mana Potion",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 4,
+          "y": 1
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Super Mana Potion",
+        "Tag": "Super Mana Potion",
+        "TextTag": "Greater Mana Potion",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 2,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unique",
+        "ID": "2348932737",
+        "QualityCode": "q_unique",
+        "Title": "Horadric Staff",
+        "Tag": "Horadric Staff",
+        "TextTag": "Horadric Staff",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "DamageMinimum": "12",
+        "DamageMaximum": "20",
+        "Durability": "182",
+        "DurabilityMaximum": "215",
+        "ItemLevel": "1",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [
+          "+50% Increased Attack Speed",
+          "+50% Damage to Undead",
+          "+10 to Life",
+          "+10 to Mana",
+          "Cold Resist +10%",
+          "Lightning Resist +10%",
+          "Fire Resist +10%",
+          "Poison Resist +35%"
+        ],
+        "Position": {
+          "x": 1,
+          "y": 0
+        },
+        "Size": {
+          "invheight": 4,
+          "invwidth": 1
+        },
+        "Worn": ""
+      },
+      {
+        "Quality": "Unknown",
+        "ID": "0",
+        "QualityCode": "",
+        "Title": "Super Mana Potion",
+        "Tag": "Super Mana Potion",
+        "TextTag": "Greater Mana Potion",
+        "Ethereal": "False",
+        "Enhanced": "False",
+        "ItemLevel": "0",
+        "LevelReq": 0,
+        "SocketCount": "0",
+        "PropertyList": [],
+        "Position": {
+          "x": 5,
+          "y": 4
+        },
+        "Size": {
+          "invheight": 1,
           "invwidth": 1
         },
         "Worn": ""
